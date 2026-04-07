@@ -1,0 +1,56 @@
+---
+name: ai-news-research
+description: AI行业最新新闻调研工具，自动抓取科技媒体新闻，生成Markdown调研报告
+version: 1.0.0
+author: Zoe
+---
+
+# AI 行业新闻调研 Skill
+
+自动抓取科技媒体最新 AI 新闻，生成结构化的 Markdown 调研报告。
+
+## 功能特点
+
+- 📰 自动抓取科技媒体新闻（36氪、虎嗅、量子位等）
+- 📊 按主题分类整理（模型发布、融资、新产品、政策等）
+- 📝 生成 Markdown 格式调研报告
+- 🔍 支持手动触发更新
+- 💾 保存历史报告记录
+
+## 使用方式
+
+```bash
+# 生成最新 AI 新闻调研报告
+bun /root/.openclaw/workspace/skills/ai-news-research/ai-news-research.ts
+
+# 指定日期范围
+bun /root/.openclaw/workspace/skills/ai-news-research/ai-news-research.ts --from 2026-04-01 --to 2026-04-07
+
+# 只获取特定来源
+bun /root/.openclaw/workspace/skills/ai-news-research/ai-news-research.ts --source 36kr
+```
+
+## 新闻来源
+
+- 36氪
+- 虎嗅
+- 量子位
+- 其他科技媒体
+
+## 分类主题
+
+- 模型发布
+- 融资动态
+- 新产品发布
+- 政策法规
+- 行业观点
+- 技术突破
+
+## 输出格式
+
+生成完整的 Markdown 报告，包含：
+- 新闻标题
+- 来源和时间
+- 摘要内容
+- 主题标签
+- 原文链接

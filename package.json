@@ -1,0 +1,16 @@
+{
+  "name": "ai-news-research",
+  "version": "1.0.0",
+  "description": "AI行业新闻调研工具",
+  "main": "ai-news-research.ts",
+  "scripts": {
+    "start": "bun ai-news-research.ts"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "dayjs": "^1.11.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.0.0"
+  }
+}
